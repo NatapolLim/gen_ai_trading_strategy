@@ -1,0 +1,9 @@
+{
+  "symbol": "BTCUSDT",
+  "timeframe": "15m",
+  "start_date": "2025-05-14T00:00:00",
+  "end_date": "2025-08-12T00:00:00",
+  "total_records": 8613,
+  "date_range": "2025-05-14 07:00:00 to 2025-08-12 00:00:00",
+  "download_timestamp": "2025-08-12T19:07:05.627999"
+}
